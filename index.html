@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h1>MARS IT Calculator</h1>
+
+    <!-- Faqat ikkita input -->
+    <input id="a" type="number" >
+    <input id="b" type="number" >
+
+    <div class="btns">
+      <button onclick="hisob('+')">Общ</button>
+      <button onclick="hisob('-')">Айирув</button>
+      <button onclick="hisob('*')">Копайтиришь</button>
+      <button onclick="hisob('/')">Разделить</button>
+      <button onclick="tozalash()">Очистить</button>
+    </div>
+
+    <div id="natija" class="result">Natija:</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
